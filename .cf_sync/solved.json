@@ -622,5 +622,11 @@
     "index": "A",
     "name": "Twins",
     "url": "https://codeforces.com/contest/160/problem/A"
+  },
+  "102697-107": {
+    "contestId": 102697,
+    "index": "107",
+    "name": "The Man Machine",
+    "url": "https://codeforces.com/contest/102697/problem/107"
   }
 }
